@@ -1,0 +1,272 @@
+  /* .ul-style, ul li a{
+text-decoration: none;
+color: rgba(0, 0, 0, 0.815);
+text-align: end;
+margin: 10px 15px;
+}
+ul li{
+    list-style: none;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-margin:1200px;
+    flex-wrap: wrap;
+    transform-origin: center;
+}
+.img{
+    max-width: 465px;
+}
+.name-style{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color: rgba(0, 0, 0, 0.753);
+    margin: 0px;
+}
+.name-style-1{
+     color: rgba(0, 0, 0, 0.753);
+}
+button{
+    color: #FFFFFF;
+    background-color: rgba(255, 0, 0, 0.534);
+    border: none;
+    padding: 18px 40px;
+    border-radius: 5px;
+}
+.about-next{
+     display: flex;
+     align-items: center;
+     max-margin: 1200px;
+     gap: 60px;
+} */
+ /* Navigation */
+.ul-style{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.ul-style ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin: 0;
+    padding: 0px 40px;
+}
+
+.ul-style a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.815);
+}
+
+/* About */
+.about,
+.about-next{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* জায়গা কম হলে নিচে চলে যাবে */
+    gap: 40px;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* দুই পাশের div */
+.about > div,
+.about-next > div{
+    flex: 1 1 400px;
+} 
+
+/* Image */
+.img{
+    width: 100%;
+    max-width: 465px;
+    height: auto;
+}
+
+/* Text */
+.name-style{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color: rgba(0, 0, 0, 0.753);
+    margin: 0;
+}
+
+.name-style-1{
+    color: rgba(0, 0, 0, 0.753);
+    line-height: 1.6;
+}
+
+/* Button */
+button{
+    color: white;
+    background-color: rgba(255, 0, 0, 0.534);
+    border: none;
+    padding: 15px 35px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* section */
+/* .images{ 
+display: flex;
+gap: 20px;
+
+}
+.images img{
+    max-width: 295.54px;
+    max-height: 169px;  
+}
+.images div{
+    box-shadow: 2px 10.58px 19.74px 2px  rgb(15, 9, 1);
+    border-radius: 10px;
+}
+.images, .max{
+ max-width: 295.54px;
+} */
+.section-A1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(0, 0, 0, 0.753);
+    margin: 35px;
+}
+.images{
+    display: flex;
+    justify-content: center; /* মাঝখানে আনবে */
+    gap: 20px;
+    flex-wrap: wrap; /* ছোট স্ক্রিনে নিচে নামবে */
+}
+
+.images div{
+    width: 295px;
+    box-shadow: 2px 10px 20px rgba(0,0,0,.2);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.images img{
+    width: 100%;
+    height: auto;
+}
+.max{
+   max-width: 295px;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.footer-box{
+    position: relative;
+}
+
+ .footer-box img{
+    width: 567px;
+    height: auto;
+    display: block; 
+} 
+
+.footer-text{
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    right: 30px;
+    transform: translateY(-50%); 
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-text p{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+} 
+
+.footer-text button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* last-section */
+.last-section{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.last-section h4{
+    margin-bottom: 10px;
+}
+
+.last-section h2{
+    margin-bottom: 20px;
+}
+
+.last-section img{
+    width: 30px;
+    margin: 0 8px;
+}
+
+/* @media screen and(max-width 818px) {
+    body{
+        display: block; 
+        margin: 0px;
+    }
+    img{
+       width: 30%px;
+       margin: 0px;
+    }*/
+@media screen and (max-width: 768px){
+    .ul-style{
+        justify-content: space-around;
+    }
+    .ul-style ul li{
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .about,
+    .about-next{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-next{
+        flex-direction: column-reverse;
+    }
+
+    .name-style{
+        font-size: 38px;
+    }
+
+    .img{
+        max-width: 350px;
+     }
+     .footer-box img{
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-text{
+        left: 20px;
+        right: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-text p{
+        font-size: 18px;
+    }
+
+    .footer-text button{
+        padding: 10px 20px;
+    }
+}
